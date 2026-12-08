@@ -1,0 +1,2 @@
+-- Fake test data only. Never put real people's details or documents here.
+-- Seed users are added in ticket 3, once signup exists.
